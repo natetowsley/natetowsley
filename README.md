@@ -55,7 +55,6 @@
 
 ## Recent projects
 - **DiffAid (Python CLI):** AI-assisted review of staged git diffs with structured, CI-friendly output.
-- **Audio Similarity Explorer:** Spotify OAuth + audio feature analysis app (WIP).
 
 ## Find me
 <a href="https://www.github.com/natetowsley/">
