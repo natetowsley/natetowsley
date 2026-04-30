@@ -7,11 +7,9 @@
     <td valign="top" width="55%">
 
 ### Quick facts
-- 🎓 CS Undergrad @ CSUMB🦦, Software Engineering concentration — **Grad 2027**
+- 🎓 CS Undergrad @ CSUMB🦦, Software Engineering concentration (**Grad 2027**)
 - 💻 Interested in full-stack + tooling (CLI/dev workflows)
-- 🧰 Comfortable with: Java, Python, JS, SQL, Git, Docker
-- 🌱 Currently learning: React/TS
-- 🎯 Goal: **SWE Internship — Summer 2026**
+- 🧰 Comfortable with: Java, Python, JS, SQL, Git
 
     </td>
     <td valign="center" width="45%" align="center">
